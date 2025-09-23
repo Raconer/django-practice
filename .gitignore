@@ -1,3 +1,7 @@
 ### VS Code ###
 .vscode/
 .venv/
+
+### python ###
+__pycache__/
+*.py[cod]
